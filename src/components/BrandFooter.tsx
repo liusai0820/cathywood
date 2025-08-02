@@ -6,7 +6,7 @@ interface BrandFooterProps {
   disclaimer: string;
 }
 
-export const BrandFooter: React.FC<BrandFooterProps> = ({ logoUrl, dataSource, disclaimer }) => {
+export const BrandFooter: React.FC<BrandFooterProps> = ({ dataSource, disclaimer }) => {
   const generationDate = new Date().toLocaleDateString('zh-CN', {
     year: 'numeric',
     month: 'long',
@@ -16,7 +16,7 @@ export const BrandFooter: React.FC<BrandFooterProps> = ({ logoUrl, dataSource, d
   return (
     <div className="flex items-start justify-between text-slate-500 text-sm">
       <div className="flex-shrink-0">
-        <img src={logoUrl} alt="Brand Logo" className="h-8" />
+        <div className="font-bold text-lg text-slate-800">[你的应用名称]</div>
       </div>
       <div className="flex-grow ml-6 text-xs leading-relaxed">
         <p><span className="font-semibold">数据时间:</span> {dataSource}</p>

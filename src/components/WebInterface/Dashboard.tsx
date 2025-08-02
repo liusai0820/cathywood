@@ -1,8 +1,9 @@
-import React, { useState, useCallback } from 'react';
+import React, { useState, useCallback, useRef } from 'react';
 import { useAuth } from './AuthProvider';
 import { DataAcquisitionPanel } from './DataAcquisitionPanel';
 import { HoldingsReport } from '@/components/HoldingsReport';
 import type { ReportData, Holding } from '@/types';
+import { toPng } from 'html-to-image';
 
 // Import assets directly to get correct paths from the bundler
 import tslaLogo from '/assets/logos/TSLA.png';
@@ -22,8 +23,8 @@ const defaultData: ReportData = {
   mainTitle: "木頭姐十大持倉股大公開！",
   subTitle: "最勁年內已升逾597%",
   brandLogo: "/assets/brand/logo.png",
-  dataSource: "持倉佔比截至2025年07月21日，年內升幅為2025年01月01日-07月21日",
-  disclaimer: "數據來源：富途牛牛、ARK官網。顯示的所有第三方商標、徽標或商標權均歸其各自所有者所有。本文內容僅供參考，不構成任何投資建議。過往業績不預示未來表現，市場有風險，投資需謹慎。",
+  dataSource: "持仓数据截至2025年07月21日",
+  disclaimer: "本图表由 [你的名字或应用名称] 生成。所有数据仅供参考，不构成任何投资建议或财务意见。过往表现不预示未来回报，市场有风险，投资需谨慎。",
   holdings: [
     { logo: tslaLogo, ticker: "TSLA", name: "特斯拉", companyName: "Tesla Inc", category: "新能源車", brandColor: "#CC0000", percentage: "9.71%", ytdChange: -18.66 },
     { logo: coinLogo, ticker: "COIN", name: "Coinbase", companyName: "Coinbase Global", category: "加密貨幣概念", brandColor: "#0052FF", percentage: "8.92%", ytdChange: 66.58 },
@@ -42,6 +43,7 @@ export const Dashboard: React.FC = () => {
   const { user, logout, hasPermission } = useAuth();
   const [data, setData] = useState<ReportData>(defaultData);
   const [statusMessage, setStatusMessage] = useState<string>('');
+  const reportRef = useRef<HTMLDivElement>(null);
 
   const handleDataUpdate = useCallback((newHoldings: Holding[], managerName: string) => {
     setData(prevData => ({
@@ -54,6 +56,38 @@ export const Dashboard: React.FC = () => {
     setTimeout(() => setStatusMessage(''), 4000);
   }, []);
 
+  const handleExport = useCallback(() => {
+    if (reportRef.current === null) {
+      return;
+    }
+
+    setStatusMessage('正在生成高清图片，请稍候...');
+
+    toPng(reportRef.current, { 
+      cacheBust: true, 
+      pixelRatio: 5, // Increased pixel ratio for ultra-high resolution
+      width: reportDimensions.width,
+      height: reportDimensions.height,
+    })
+      .then((dataUrl) => {
+        const managerName = data.managerName.replace(/\s+/g, '-');
+        const date = new Date().toISOString().split('T')[0];
+        const fileName = `Report-${managerName}-${date}.png`;
+
+        const link = document.createElement('a');
+        link.download = fileName;
+        link.href = dataUrl;
+        link.click();
+        setStatusMessage('图片导出成功！');
+        setTimeout(() => setStatusMessage(''), 4000);
+      })
+      .catch((err) => {
+        console.error('oops, something went wrong!', err);
+        setStatusMessage('图片导出失败，请重试。');
+        setTimeout(() => setStatusMessage(''), 4000);
+      });
+  }, [reportRef, data.managerName]);
+
   const [generationHistory] = useState<string[]>(['report_2025-08-01.png', 'report_2025-07-31.png']);
 
   // --- Define dimensions for robust scaling ---
@@ -63,6 +97,8 @@ export const Dashboard: React.FC = () => {
     width: `${reportDimensions.width * previewScale}px`,
     height: `${reportDimensions.height * previewScale}px`,
     overflow: 'hidden',
+    border: '1px solid #e2e8f0', // Added border
+    backgroundColor: '#f8fafc', // Added background color
   };
   const previewTransformStyle = {
     transform: `scale(${previewScale})`,
@@ -108,13 +144,16 @@ export const Dashboard: React.FC = () => {
           </div>
           <div className="lg:col-span-2">
             <div className="bg-white rounded-xl shadow-md p-6 sticky top-24">
-              <h2 className="text-lg font-semibold text-slate-800 mb-4">实时预览</h2>
+              <div className="flex justify-between items-center mb-4">
+                <h2 className="text-lg font-semibold text-slate-800">实时预览</h2>
+                <button onClick={handleExport} className="px-4 py-2 text-sm font-medium text-white bg-blue-600 rounded-md hover:bg-blue-700 transition-colors">导出图片</button>
+              </div>
               <div className="w-full flex items-center justify-center bg-slate-50 rounded-lg p-4">
                 {data.holdings.length > 0 ? (
                   // The robust "Viewport Scaling" container
                   <div style={previewViewportStyle}>
                     <div style={previewTransformStyle}>
-                      <HoldingsReport key={JSON.stringify(data)} data={data} />
+                      <HoldingsReport ref={reportRef} key={JSON.stringify(data)} data={data} />
                     </div>
                   </div>
                 ) : (

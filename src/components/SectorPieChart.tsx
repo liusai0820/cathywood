@@ -73,7 +73,7 @@ export const SectorPieChart: React.FC<FanArcChartProps> = ({
       const maxFontSizeFromWidth = (arcWidth / (holding.ticker.length || 1)) / approxCharAspectRatio * 0.9;
 
       // The final font size is the minimum of the two constraints
-      const fontSize = Math.min(maxFontSizeFromHeight, maxFontSizeFromWidth);
+      const fontSize = Math.min(maxFontSizeFromHeight, maxFontSizeFromWidth) * 0.8; // Reduce font size by 20%
 
       sectors.push({ ...holding, path, textX, textY, fontSize });
       currentAngle = endAngle;
@@ -147,19 +147,18 @@ export const SectorPieChart: React.FC<FanArcChartProps> = ({
               height: '100%',
               borderRadius: '50%',
               overflow: 'hidden',
-              border: '8px solid white',
-              boxSizing: 'border-box',
             }}
           >
             <img
-              src={managerPhoto}
-              alt="Manager"
-              style={{
-                width: '100%',
-                height: '100%',
-                objectFit: 'cover',
-              }}
-            />
+                src={managerPhoto}
+                alt="Manager"
+                style={{
+                  width: '100%',
+                  height: '100%',
+                  borderRadius: '50%',
+                  objectFit: 'cover',
+                }}
+              />
           </div>
         </foreignObject>
       </svg>

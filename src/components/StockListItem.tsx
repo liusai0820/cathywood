@@ -50,10 +50,10 @@ export const StockListItem: React.FC<Holding & { rank: number }> = ({
       </div>
 
       {/* Column 3: Percentage (Left Aligned) */}
-      <div className="w-32 text-left font-bold text-2xl text-slate-900 tracking-tighter flex-shrink-0">{percentage}</div>
+      <div className="w-32 text-left font-bold text-3xl text-slate-900 tracking-tighter flex-shrink-0">{percentage}</div>
 
       {/* Column 4: YTD Change (Left Aligned) */}
-      <div className={`w-32 text-left font-semibold text-2xl ${isPositive ? 'text-green-600' : 'text-red-600'} flex-shrink-0`}>
+      <div className={`w-32 text-left font-bold text-4xl ${isPositive ? 'text-green-600' : 'text-red-600'} flex-shrink-0`}>
         {ytdChangeText}
       </div>
     </div>

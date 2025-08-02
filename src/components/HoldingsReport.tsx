@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { forwardRef } from 'react';
 import { SectorPieChart } from './SectorPieChart';
 import { StockListItem } from './StockListItem';
 import { BrandFooter } from './BrandFooter';
@@ -8,7 +8,7 @@ import type { ReportData } from '@/types';
  * A complete, self-contained, and professionally designed report component.
  * Final definitive version using a 1080x1728 (5:8) canvas to match the reference aspect ratio.
  */
-export const HoldingsReport: React.FC<{ data: ReportData }> = ({ data }) => {
+export const HoldingsReport = forwardRef<HTMLDivElement, { data: ReportData }>(({ data }, ref) => {
   const {
     mainTitle,
     subTitle,
@@ -30,6 +30,7 @@ export const HoldingsReport: React.FC<{ data: ReportData }> = ({ data }) => {
 
   return (
     <div 
+      ref={ref}
       className="w-[1080px] h-[1728px] bg-white rounded-3xl shadow-2xl p-16 flex flex-col relative overflow-hidden font-sans"
       id="holdings-report"
     >
@@ -40,7 +41,7 @@ export const HoldingsReport: React.FC<{ data: ReportData }> = ({ data }) => {
 
       <main className="flex-grow relative grid grid-cols-5 gap-x-12 mt-16">
         <div className="relative h-full col-span-2">
-          <div className="absolute top-1/2 w-[900px] h-[900px] transform -translate-y-1/2 -translate-x-[45%]">
+          <div className="absolute top-1/2 w-[900px] h-[900px] transform -translate-y-1/2 -translate-x-[55%]">
             <SectorPieChart
               holdings={sortedHoldings}
               managerName={managerName}
@@ -52,7 +53,12 @@ export const HoldingsReport: React.FC<{ data: ReportData }> = ({ data }) => {
           </div>
         </div>
         <div className="flex flex-col justify-center col-span-3">
-          <div className="space-y-6">
+          <div className="flex text-sm font-semibold text-slate-500 px-4 pb-2 border-b border-slate-200">
+            <div className="flex-grow">持仓公司</div>
+            <div className="w-32 text-left">持仓比例</div>
+            <div className="w-32 text-left">今年以来表现</div>
+          </div>
+          <div className="space-y-6 mt-4">
             {sortedHoldings.map((holding, index) => (
               <StockListItem
                 key={holding.ticker}
@@ -75,4 +81,4 @@ export const HoldingsReport: React.FC<{ data: ReportData }> = ({ data }) => {
       </footer>
     </div>
   );
-};
+});
