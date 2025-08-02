@@ -1,0 +1,7 @@
+# Assets directory
+# Place your logo images, manager photos, and other static assets here
+
+## Structure:
+# - logos/          (company logo files)
+# - photos/         (manager photos)
+# - brand/          (brand assets)

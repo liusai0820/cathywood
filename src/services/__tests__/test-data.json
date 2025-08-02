@@ -1,0 +1,22 @@
+{
+  "managerName": "Test Manager",
+  "managerPhoto": "assets/photos/test.png",
+  "mainTitle": "Test Title",
+  "subTitle": "Test Subtitle",
+  "brandLogo": "assets/brand/logo.png",
+  "dataSource": "Test Data Source",
+  "disclaimer": "Test Disclaimer",
+  "sectorColors": ["#ff0000", "#00ff00", "#0000ff"],
+  "holdings": [
+    {
+      "logo": "assets/logos/test.svg",
+      "ticker": "TEST",
+      "name": "Test Company",
+      "companyName": "Test Company Inc",
+      "category": "Technology",
+      "categoryColor": "#ff0000",
+      "percentage": "10.50%",
+      "ytdChange": 15.25
+    }
+  ]
+}

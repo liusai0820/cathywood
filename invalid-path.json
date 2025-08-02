@@ -1,0 +1,651 @@
+{
+  "exportTime": "2025-08-02T03:01:23.480Z",
+  "config": {
+    "level": "debug",
+    "enableFileLogging": true,
+    "logFilePath": "logs/generator.log",
+    "enableConsoleLogging": false,
+    "enablePerformanceLogging": true,
+    "maxLogFileSize": 1,
+    "maxLogFiles": 3
+  },
+  "performanceMetrics": {
+    "startTime": 1754103683463,
+    "memoryUsage": {
+      "rss": 754286592,
+      "heapTotal": 81461248,
+      "heapUsed": 51861216,
+      "external": 4894734,
+      "arrayBuffers": 299655
+    },
+    "operationCounts": {
+      "dataValidations": 2,
+      "assetChecks": 1,
+      "retryAttempts": 0,
+      "browserRestarts": 0
+    },
+    "endTime": 1754103683480,
+    "duration": 17
+  },
+  "errorSummary": {
+    "totalErrors": 8,
+    "errorsByType": {
+      "UNKNOWN": 4,
+      "DATA_NOT_FOUND": 3,
+      "ASSET_NOT_FOUND": 1
+    },
+    "recentErrors": [
+      {
+        "timestamp": "2025-08-02T03:01:23.463Z",
+        "level": "error",
+        "message": "Error message",
+        "memoryUsage": 48978264
+      },
+      {
+        "timestamp": "2025-08-02T03:01:23.465Z",
+        "level": "error",
+        "message": "Error message",
+        "memoryUsage": 49133872
+      },
+      {
+        "timestamp": "2025-08-02T03:01:23.471Z",
+        "level": "error",
+        "message": "Test error message",
+        "context": "TEST_CONTEXT",
+        "details": {
+          "type": "DATA_NOT_FOUND",
+          "userFriendlyMessage": "User friendly message",
+          "suggestions": [
+            "Suggestion 1",
+            "Suggestion 2"
+          ],
+          "severity": "high",
+          "details": {
+            "testDetail": "value"
+          },
+          "stack": "GeneratorError: Test error message\n    at /Users/qibaoba/Desktop/个人/All in Code/image/src/services/__tests__/Logger.test.ts:95:21\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:135:14\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:60:26\n    at runTest (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:781:17)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runFiles (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:958:5)\n    at startTests (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:967:3)\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/vitest/dist/chunks/runtime-runBaseTests.oAvMKtQC.js:116:7"
+        },
+        "memoryUsage": 50000528
+      },
+      {
+        "timestamp": "2025-08-02T03:01:23.472Z",
+        "level": "error",
+        "message": "Regular error",
+        "context": "TEST_CONTEXT",
+        "details": {
+          "name": "Error",
+          "stack": "Error: Regular error\n    at /Users/qibaoba/Desktop/个人/All in Code/image/src/services/__tests__/Logger.test.ts:117:21\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:135:14\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:60:26\n    at runTest (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:781:17)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runFiles (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:958:5)\n    at startTests (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:967:3)\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/vitest/dist/chunks/runtime-runBaseTests.oAvMKtQC.js:116:7"
+        },
+        "memoryUsage": 50239040
+      },
+      {
+        "timestamp": "2025-08-02T03:01:23.475Z",
+        "level": "error",
+        "message": "Error message",
+        "memoryUsage": 50696072
+      },
+      {
+        "timestamp": "2025-08-02T03:01:23.477Z",
+        "level": "error",
+        "message": "Error 1",
+        "details": {
+          "type": "DATA_NOT_FOUND",
+          "userFriendlyMessage": "The data file could not be found or accessed. Please check that data.json exists in your project directory.",
+          "suggestions": [
+            "Ensure data.json exists in your project root directory",
+            "Check file permissions - the file should be readable",
+            "Verify the file path is correct"
+          ],
+          "severity": "medium",
+          "stack": "GeneratorError: Error 1\n    at /Users/qibaoba/Desktop/个人/All in Code/image/src/services/__tests__/Logger.test.ts:186:22\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:135:14\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:60:26\n    at runTest (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:781:17)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runFiles (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:958:5)\n    at startTests (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:967:3)\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/vitest/dist/chunks/runtime-runBaseTests.oAvMKtQC.js:116:7"
+        },
+        "memoryUsage": 51018680
+      },
+      {
+        "timestamp": "2025-08-02T03:01:23.477Z",
+        "level": "error",
+        "message": "Error 2",
+        "details": {
+          "type": "ASSET_NOT_FOUND",
+          "userFriendlyMessage": "Some image assets are missing. Please ensure all referenced images exist in the assets folder.",
+          "suggestions": [
+            "Check that all image files exist in the assets/ folder",
+            "Verify file paths in your data.json are correct",
+            "Ensure image files have supported extensions (.png, .jpg, .svg)",
+            "Check file permissions for the assets directory"
+          ],
+          "severity": "medium",
+          "stack": "GeneratorError: Error 2\n    at /Users/qibaoba/Desktop/个人/All in Code/image/src/services/__tests__/Logger.test.ts:187:22\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:135:14\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:60:26\n    at runTest (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:781:17)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runFiles (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:958:5)\n    at startTests (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:967:3)\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/vitest/dist/chunks/runtime-runBaseTests.oAvMKtQC.js:116:7"
+        },
+        "memoryUsage": 51109016
+      },
+      {
+        "timestamp": "2025-08-02T03:01:23.477Z",
+        "level": "error",
+        "message": "Error 3",
+        "details": {
+          "type": "DATA_NOT_FOUND",
+          "userFriendlyMessage": "The data file could not be found or accessed. Please check that data.json exists in your project directory.",
+          "suggestions": [
+            "Ensure data.json exists in your project root directory",
+            "Check file permissions - the file should be readable",
+            "Verify the file path is correct"
+          ],
+          "severity": "medium",
+          "stack": "GeneratorError: Error 3\n    at /Users/qibaoba/Desktop/个人/All in Code/image/src/services/__tests__/Logger.test.ts:188:22\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:135:14\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:60:26\n    at runTest (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:781:17)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runFiles (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:958:5)\n    at startTests (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:967:3)\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/vitest/dist/chunks/runtime-runBaseTests.oAvMKtQC.js:116:7"
+        },
+        "memoryUsage": 51199768
+      }
+    ]
+  },
+  "logs": [
+    {
+      "timestamp": "2025-08-02T03:01:23.463Z",
+      "level": "debug",
+      "message": "Debug message",
+      "memoryUsage": 48975512
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.463Z",
+      "level": "info",
+      "message": "Info message",
+      "memoryUsage": 48976744
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.463Z",
+      "level": "warn",
+      "message": "Warning message",
+      "memoryUsage": 48977504
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.463Z",
+      "level": "error",
+      "message": "Error message",
+      "memoryUsage": 48978264
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.465Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 904855552,
+          "heapTotal": 81199104,
+          "heapUsed": 49087712,
+          "external": 4849416,
+          "arrayBuffers": 254337
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683465,
+        "duration": 2
+      },
+      "memoryUsage": 49088168
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.465Z",
+      "level": "debug",
+      "message": "Debug message",
+      "memoryUsage": 49132144
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.465Z",
+      "level": "info",
+      "message": "Info message",
+      "memoryUsage": 49132616
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.465Z",
+      "level": "warn",
+      "message": "Warning message",
+      "memoryUsage": 49133328
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.465Z",
+      "level": "error",
+      "message": "Error message",
+      "memoryUsage": 49133872
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.470Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 893173760,
+          "heapTotal": 81199104,
+          "heapUsed": 49662592,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683470,
+        "duration": 7
+      },
+      "memoryUsage": 49663272
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.470Z",
+      "level": "info",
+      "message": "Test message",
+      "context": "TEST_CONTEXT",
+      "details": {
+        "key": "value"
+      },
+      "memoryUsage": 49700864
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.471Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 882507776,
+          "heapTotal": 81199104,
+          "heapUsed": 49835400,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683471,
+        "duration": 8
+      },
+      "memoryUsage": 49835904
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.471Z",
+      "level": "error",
+      "message": "Test error message",
+      "context": "TEST_CONTEXT",
+      "details": {
+        "type": "DATA_NOT_FOUND",
+        "userFriendlyMessage": "User friendly message",
+        "suggestions": [
+          "Suggestion 1",
+          "Suggestion 2"
+        ],
+        "severity": "high",
+        "details": {
+          "testDetail": "value"
+        },
+        "stack": "GeneratorError: Test error message\n    at /Users/qibaoba/Desktop/个人/All in Code/image/src/services/__tests__/Logger.test.ts:95:21\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:135:14\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:60:26\n    at runTest (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:781:17)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runFiles (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:958:5)\n    at startTests (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:967:3)\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/vitest/dist/chunks/runtime-runBaseTests.oAvMKtQC.js:116:7"
+      },
+      "memoryUsage": 50000528
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.472Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 864305152,
+          "heapTotal": 81199104,
+          "heapUsed": 50116056,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683472,
+        "duration": 9
+      },
+      "memoryUsage": 50116560
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.472Z",
+      "level": "error",
+      "message": "Regular error",
+      "context": "TEST_CONTEXT",
+      "details": {
+        "name": "Error",
+        "stack": "Error: Regular error\n    at /Users/qibaoba/Desktop/个人/All in Code/image/src/services/__tests__/Logger.test.ts:117:21\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:135:14\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:60:26\n    at runTest (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:781:17)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runFiles (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:958:5)\n    at startTests (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:967:3)\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/vitest/dist/chunks/runtime-runBaseTests.oAvMKtQC.js:116:7"
+      },
+      "memoryUsage": 50239040
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.473Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 851001344,
+          "heapTotal": 81199104,
+          "heapUsed": 50368992,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683473,
+        "duration": 10
+      },
+      "memoryUsage": 50369496
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.473Z",
+      "level": "info",
+      "message": "Performance: test-operation",
+      "context": "PERFORMANCE",
+      "details": {
+        "duration": 1500,
+        "memoryUsage": {
+          "rss": 843923456,
+          "heapTotal": 81199104,
+          "heapUsed": 50412480,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "extra": "data"
+      },
+      "memoryUsage": 50413496
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.474Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 836435968,
+          "heapTotal": 81199104,
+          "heapUsed": 50539928,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683474,
+        "duration": 11
+      },
+      "memoryUsage": 50540432
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.474Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 833880064,
+          "heapTotal": 81199104,
+          "heapUsed": 50579600,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683474,
+        "duration": 11
+      },
+      "memoryUsage": 50580136
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.474Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 829046784,
+          "heapTotal": 81199104,
+          "heapUsed": 50649400,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683474,
+        "duration": 11
+      },
+      "memoryUsage": 50650192
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.475Z",
+      "level": "debug",
+      "message": "Debug message",
+      "memoryUsage": 50694512
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.475Z",
+      "level": "info",
+      "message": "Info message",
+      "memoryUsage": 50695032
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.475Z",
+      "level": "warn",
+      "message": "Warning message",
+      "memoryUsage": 50695552
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.475Z",
+      "level": "error",
+      "message": "Error message",
+      "memoryUsage": 50696072
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.476Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 802963456,
+          "heapTotal": 81461248,
+          "heapUsed": 50878112,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683476,
+        "duration": 13
+      },
+      "memoryUsage": 50878616
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.477Z",
+      "level": "error",
+      "message": "Error 1",
+      "details": {
+        "type": "DATA_NOT_FOUND",
+        "userFriendlyMessage": "The data file could not be found or accessed. Please check that data.json exists in your project directory.",
+        "suggestions": [
+          "Ensure data.json exists in your project root directory",
+          "Check file permissions - the file should be readable",
+          "Verify the file path is correct"
+        ],
+        "severity": "medium",
+        "stack": "GeneratorError: Error 1\n    at /Users/qibaoba/Desktop/个人/All in Code/image/src/services/__tests__/Logger.test.ts:186:22\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:135:14\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:60:26\n    at runTest (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:781:17)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runFiles (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:958:5)\n    at startTests (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:967:3)\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/vitest/dist/chunks/runtime-runBaseTests.oAvMKtQC.js:116:7"
+      },
+      "memoryUsage": 51018680
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.477Z",
+      "level": "error",
+      "message": "Error 2",
+      "details": {
+        "type": "ASSET_NOT_FOUND",
+        "userFriendlyMessage": "Some image assets are missing. Please ensure all referenced images exist in the assets folder.",
+        "suggestions": [
+          "Check that all image files exist in the assets/ folder",
+          "Verify file paths in your data.json are correct",
+          "Ensure image files have supported extensions (.png, .jpg, .svg)",
+          "Check file permissions for the assets directory"
+        ],
+        "severity": "medium",
+        "stack": "GeneratorError: Error 2\n    at /Users/qibaoba/Desktop/个人/All in Code/image/src/services/__tests__/Logger.test.ts:187:22\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:135:14\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:60:26\n    at runTest (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:781:17)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runFiles (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:958:5)\n    at startTests (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:967:3)\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/vitest/dist/chunks/runtime-runBaseTests.oAvMKtQC.js:116:7"
+      },
+      "memoryUsage": 51109016
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.477Z",
+      "level": "error",
+      "message": "Error 3",
+      "details": {
+        "type": "DATA_NOT_FOUND",
+        "userFriendlyMessage": "The data file could not be found or accessed. Please check that data.json exists in your project directory.",
+        "suggestions": [
+          "Ensure data.json exists in your project root directory",
+          "Check file permissions - the file should be readable",
+          "Verify the file path is correct"
+        ],
+        "severity": "medium",
+        "stack": "GeneratorError: Error 3\n    at /Users/qibaoba/Desktop/个人/All in Code/image/src/services/__tests__/Logger.test.ts:188:22\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:135:14\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:60:26\n    at runTest (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:781:17)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runSuite (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:909:15)\n    at runFiles (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:958:5)\n    at startTests (file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/@vitest/runner/dist/index.js:967:3)\n    at file:///Users/qibaoba/Desktop/%E4%B8%AA%E4%BA%BA/All%20in%20Code/image/node_modules/vitest/dist/chunks/runtime-runBaseTests.oAvMKtQC.js:116:7"
+      },
+      "memoryUsage": 51199768
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.477Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 777420800,
+          "heapTotal": 81461248,
+          "heapUsed": 51324816,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683477,
+        "duration": 14
+      },
+      "memoryUsage": 51325320
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.478Z",
+      "level": "info",
+      "message": "Test message 1",
+      "memoryUsage": 51359896
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.478Z",
+      "level": "info",
+      "message": "Test message 2",
+      "memoryUsage": 51360416
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.478Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 756924416,
+          "heapTotal": 81461248,
+          "heapUsed": 51524912,
+          "external": 4863122,
+          "arrayBuffers": 268043
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683478,
+        "duration": 15
+      },
+      "memoryUsage": 51525448
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.478Z",
+      "level": "info",
+      "message": "Test message",
+      "memoryUsage": 51564848
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.480Z",
+      "level": "info",
+      "message": "Logs exported to test-export.json",
+      "context": "EXPORT",
+      "memoryUsage": 51676096
+    },
+    {
+      "timestamp": "2025-08-02T03:01:23.480Z",
+      "level": "info",
+      "message": "Logger shutting down",
+      "context": "SYSTEM",
+      "details": {
+        "startTime": 1754103683463,
+        "memoryUsage": {
+          "rss": 754253824,
+          "heapTotal": 81461248,
+          "heapUsed": 51833608,
+          "external": 4894734,
+          "arrayBuffers": 299655
+        },
+        "operationCounts": {
+          "dataValidations": 2,
+          "assetChecks": 1,
+          "retryAttempts": 0,
+          "browserRestarts": 0
+        },
+        "endTime": 1754103683480,
+        "duration": 17
+      },
+      "memoryUsage": 51834112
+    }
+  ]
+}

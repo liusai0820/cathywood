@@ -1,0 +1,188 @@
+{
+  "validCompleteData": {
+    "managerName": "Test Manager",
+    "managerPhoto": "assets/photos/cathie.png",
+    "mainTitle": "测试标题",
+    "subTitle": "测试副标题",
+    "brandLogo": "assets/brand/logo.png",
+    "dataSource": "测试数据来源",
+    "disclaimer": "测试免责声明",
+    "sectorColors": ["#3b82f6", "#f97316", "#06b6d4"],
+    "holdings": [
+      {
+        "logo": "assets/logos/tsla.svg",
+        "ticker": "TSLA",
+        "name": "特斯拉",
+        "companyName": "Tesla Inc",
+        "category": "电动车",
+        "categoryColor": "#3b82f6",
+        "percentage": "10.00%",
+        "ytdChange": 25.5
+      },
+      {
+        "logo": "assets/logos/coin.svg",
+        "ticker": "COIN",
+        "name": "Coinbase",
+        "companyName": "Coinbase Global Inc",
+        "category": "虚拟货币",
+        "categoryColor": "#f97316",
+        "percentage": "8.50%",
+        "ytdChange": -15.2
+      }
+    ]
+  },
+  "minimalValidData": {
+    "managerName": "Minimal Manager",
+    "managerPhoto": "assets/photos/cathie.png",
+    "mainTitle": "最小测试",
+    "subTitle": "副标题",
+    "brandLogo": "assets/brand/logo.png",
+    "dataSource": "数据来源",
+    "disclaimer": "免责声明",
+    "sectorColors": ["#3b82f6"],
+    "holdings": [
+      {
+        "logo": "assets/logos/tsla.svg",
+        "ticker": "TEST",
+        "name": "测试",
+        "companyName": "Test Company",
+        "category": "测试",
+        "categoryColor": "#3b82f6",
+        "percentage": "100.00%",
+        "ytdChange": 0
+      }
+    ]
+  },
+  "largeDataSet": {
+    "managerName": "Large Portfolio Manager",
+    "managerPhoto": "assets/photos/cathie.png",
+    "mainTitle": "大型投资组合测试",
+    "subTitle": "包含多个持仓的测试",
+    "brandLogo": "assets/brand/logo.png",
+    "dataSource": "大数据集测试来源",
+    "disclaimer": "大数据集免责声明",
+    "sectorColors": ["#3b82f6", "#f97316", "#06b6d4", "#8b5cf6", "#10b981"],
+    "holdings": [
+      {
+        "logo": "assets/logos/tsla.svg",
+        "ticker": "TSLA",
+        "name": "特斯拉",
+        "companyName": "Tesla Inc",
+        "category": "电动车",
+        "categoryColor": "#3b82f6",
+        "percentage": "15.00%",
+        "ytdChange": 25.5
+      },
+      {
+        "logo": "assets/logos/coin.svg",
+        "ticker": "COIN",
+        "name": "Coinbase",
+        "companyName": "Coinbase Global Inc",
+        "category": "虚拟货币",
+        "categoryColor": "#f97316",
+        "percentage": "12.50%",
+        "ytdChange": -15.2
+      },
+      {
+        "logo": "assets/logos/rblx.svg",
+        "ticker": "RBLX",
+        "name": "Roblox",
+        "companyName": "Roblox Corporation",
+        "category": "游戏",
+        "categoryColor": "#06b6d4",
+        "percentage": "10.00%",
+        "ytdChange": 45.8
+      },
+      {
+        "logo": "assets/logos/roku.svg",
+        "ticker": "ROKU",
+        "name": "Roku",
+        "companyName": "Roku Inc",
+        "category": "媒体",
+        "categoryColor": "#8b5cf6",
+        "percentage": "8.75%",
+        "ytdChange": 12.3
+      },
+      {
+        "logo": "assets/logos/shop.svg",
+        "ticker": "SHOP",
+        "name": "Shopify",
+        "companyName": "Shopify Inc",
+        "category": "电商",
+        "categoryColor": "#10b981",
+        "percentage": "7.25%",
+        "ytdChange": -8.9
+      }
+    ]
+  },
+  "extremeValues": {
+    "managerName": "Extreme Values Manager",
+    "managerPhoto": "assets/photos/cathie.png",
+    "mainTitle": "极值测试标题",
+    "subTitle": "测试极端数值情况",
+    "brandLogo": "assets/brand/logo.png",
+    "dataSource": "极值测试数据来源",
+    "disclaimer": "极值测试免责声明",
+    "sectorColors": ["#3b82f6", "#f97316"],
+    "holdings": [
+      {
+        "logo": "assets/logos/tsla.svg",
+        "ticker": "HIGH",
+        "name": "高涨幅股票",
+        "companyName": "High Gain Company",
+        "category": "高增长",
+        "categoryColor": "#3b82f6",
+        "percentage": "50.00%",
+        "ytdChange": 999.99
+      },
+      {
+        "logo": "assets/logos/coin.svg",
+        "ticker": "LOW",
+        "name": "大跌股票",
+        "companyName": "Big Loss Company",
+        "category": "高风险",
+        "categoryColor": "#f97316",
+        "percentage": "50.00%",
+        "ytdChange": -99.99
+      }
+    ]
+  },
+  "invalidData": {
+    "missingFields": {
+      "managerName": "Test Manager"
+    },
+    "invalidTypes": {
+      "managerName": 123,
+      "managerPhoto": "assets/photos/cathie.png",
+      "mainTitle": "测试标题",
+      "subTitle": "测试副标题",
+      "brandLogo": "assets/brand/logo.png",
+      "dataSource": "测试数据来源",
+      "disclaimer": "测试免责声明",
+      "sectorColors": "not-an-array",
+      "holdings": "not-an-array"
+    },
+    "missingAssets": {
+      "managerName": "Missing Assets Manager",
+      "managerPhoto": "assets/photos/nonexistent.png",
+      "mainTitle": "缺失资源测试",
+      "subTitle": "测试缺失资源情况",
+      "brandLogo": "assets/brand/missing.png",
+      "dataSource": "缺失资源测试数据来源",
+      "disclaimer": "缺失资源测试免责声明",
+      "sectorColors": ["#3b82f6"],
+      "holdings": [
+        {
+          "logo": "assets/logos/nonexistent.svg",
+          "ticker": "MISS",
+          "name": "缺失Logo",
+          "companyName": "Missing Logo Company",
+          "category": "测试",
+          "categoryColor": "#3b82f6",
+          "percentage": "100.00%",
+          "ytdChange": 0
+        }
+      ]
+    }
+  }
+}

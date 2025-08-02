@@ -1,0 +1,123 @@
+{
+  "managerName": "Cathie Wood",
+  "managerPhoto": "assets/photos/cathie.png",
+  "mainTitle": "木頭姐十大持倉股大公開！",
+  "subTitle": "最勁年內已升逾597%",
+  "brandLogo": "assets/brand/logo.png",
+  "dataSource": "數據來源：持倉佔比數據2025年07月21日，年內升幅數據2025年01月01日-07月21日",
+  "disclaimer": "數據來源：富途牛牛、ARK官網。本圖表僅供參考，不構成投資建議。市場有風險，投資需謹慎。大額資金請分散投資。過往業績不代表未來表現，投資者應謹慎考慮。",
+  "sectorColors": [
+    "#3b82f6",
+    "#f97316", 
+    "#06b6d4",
+    "#8b5cf6",
+    "#10b981",
+    "#ec4899",
+    "#eab308",
+    "#ef4444",
+    "#6366f1",
+    "#14b8a6"
+  ],
+  "holdings": [
+    {
+      "logo": "assets/logos/tsla.svg",
+      "ticker": "TSLA",
+      "name": "特斯拉",
+      "companyName": "Tesla Inc",
+      "category": "電動車",
+      "categoryColor": "#3b82f6",
+      "percentage": "9.71%",
+      "ytdChange": -18.66
+    },
+    {
+      "logo": "assets/logos/coin.svg",
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "companyName": "Coinbase Global Inc",
+      "category": "虛擬貨幣服務",
+      "categoryColor": "#f97316",
+      "percentage": "8.92%",
+      "ytdChange": 66.58
+    },
+    {
+      "logo": "assets/logos/rblx.svg",
+      "ticker": "RBLX",
+      "name": "Roblox",
+      "companyName": "Roblox Corporation",
+      "category": "AI遊戲軟件",
+      "categoryColor": "#06b6d4",
+      "percentage": "6.89%",
+      "ytdChange": 115.17
+    },
+    {
+      "logo": "assets/logos/roku.svg",
+      "ticker": "ROKU",
+      "name": "Roku Inc",
+      "companyName": "Roku Inc",
+      "category": "串流媒體",
+      "categoryColor": "#8b5cf6",
+      "percentage": "6.76%",
+      "ytdChange": 23.34
+    },
+    {
+      "logo": "assets/logos/crsp.svg",
+      "ticker": "CRSP",
+      "name": "CRISPR Therapeutics",
+      "companyName": "CRISPR Therapeutics AG",
+      "category": "AI醫療",
+      "categoryColor": "#10b981",
+      "percentage": "6.16%",
+      "ytdChange": 65.98
+    },
+    {
+      "logo": "assets/logos/hood.svg",
+      "ticker": "HOOD",
+      "name": "Robinhood",
+      "companyName": "Robinhood Markets Inc",
+      "category": "虛擬貨幣服務",
+      "categoryColor": "#f97316",
+      "percentage": "5.20%",
+      "ytdChange": 180.03
+    },
+    {
+      "logo": "assets/logos/crcl.svg",
+      "ticker": "CRCL",
+      "name": "Circle",
+      "companyName": "Circle Internet Financial",
+      "category": "虛擬貨幣服務",
+      "categoryColor": "#f97316",
+      "percentage": "5.12%",
+      "ytdChange": 597.10
+    },
+    {
+      "logo": "assets/logos/shop.svg",
+      "ticker": "SHOP",
+      "name": "Shopify",
+      "companyName": "Shopify Inc",
+      "category": "AI電商軟件",
+      "categoryColor": "#06b6d4",
+      "percentage": "4.71%",
+      "ytdChange": 20.78
+    },
+    {
+      "logo": "assets/logos/temp.svg",
+      "ticker": "TEMP",
+      "name": "Tempus AI",
+      "companyName": "Tempus AI Inc",
+      "category": "AI醫療",
+      "categoryColor": "#10b981",
+      "percentage": "4.40%",
+      "ytdChange": 71.83
+    },
+    {
+      "logo": "assets/logos/pltr.svg",
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "companyName": "Palantir Technologies Inc",
+      "category": "AI數據軟件",
+      "categoryColor": "#06b6d4",
+      "percentage": "4.27%",
+      "ytdChange": 100.70
+    }
+  ]
+}
